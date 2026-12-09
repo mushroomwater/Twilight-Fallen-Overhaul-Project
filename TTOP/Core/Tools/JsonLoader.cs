@@ -12,11 +12,6 @@ namespace TTOP.Core.Tools
         ISptLogger<JsonLoader> logger,
         ModHelper modHelper)
     {
-        private static readonly JsonSerializerOptions _options = new()
-        {
-            PropertyNameCaseInsensitive = true
-        };
-
         public object? ConfigLoader(Type configType, List<string> configPathFromData)
         {
             if (configPathFromData == null)
@@ -42,7 +37,12 @@ namespace TTOP.Core.Tools
             }
 
             string json = File.ReadAllText(configPath);
-            var config = JsonSerializer.Deserialize(json, configType, _options);
+            var options = new JsonSerializerOptions
+            {
+                ReadCommentHandling = JsonCommentHandling.Skip,
+                PropertyNameCaseInsensitive = true
+            };
+            var config = JsonSerializer.Deserialize(json, configType, options);
 
             return config ?? throw new ($"Deserialization of {configPath} returned null.");
         }

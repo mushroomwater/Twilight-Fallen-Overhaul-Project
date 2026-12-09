@@ -24,7 +24,8 @@ public class AmmoOverHaul(
     LocaleTable localeTable,
     LocaleService localeService,
     JsonLoader jsonLoader,
-    Compatibility compatibility)
+    Compatibility compatibility,
+    ItemLocalization itemLocalization)
     : IOnLoad
 {
     public Task OnLoadAsync(CancellationToken cancellationToken)
@@ -41,6 +42,7 @@ public class AmmoOverHaul(
         {
             logger.Error("[ERROR] Componenet ammo system failed to load!\neditAmmoConfig or customCaliberConfig returned null!");
             logger.Info("\nAmmo System End");
+
             return Task.CompletedTask;
         }
 
@@ -109,23 +111,39 @@ public class AmmoOverHaul(
                 continue;
             }
 
+            if (ammo.Properties == null)
+            {
+                logger.Error($"[ERROR] {entry.Key} Name: {ammo.Name} ammo properties  is null!");
+                continue;
+            }
+
+            if (entry.Value.Description == null)
+            {
+                continue;
+            }
+
+            string description = string.Join("\n", entry.Value.Description);
+            ammo.Properties.Description = description;
+
+            itemLocalization.UpdateItemLocale(entry.Key, entry.Value.Name, entry.Value.ShortName, description);
+
             if (entry.Value.Damage.HasValue)
             {
-                ammo.Properties!.Damage = entry.Value.Damage.Value;
+                ammo.Properties.Damage = entry.Value.Damage.Value;
             }
 
             if (entry.Value.PenetrationPower.HasValue)
             {
-                ammo.Properties!.PenetrationPower = entry.Value.PenetrationPower.Value;
+                ammo.Properties.PenetrationPower = entry.Value.PenetrationPower.Value;
             }
 
-            var ammoDamage = ammo.Properties!.Damage;
-            var ammoPen = ammo.Properties.PenetrationPower;
-            var ammoCailber = ammo.Properties.Caliber;
+            logger.Info(ammo.Properties.Description);
 
             ammoCount += 1;
         }
+
         logger.Success($"[SUCCESS] {ammoCount} Ammo stats edited!");
+
         return allSuccessful;
     }
 

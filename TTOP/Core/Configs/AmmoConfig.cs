@@ -2,6 +2,9 @@
 {
     public class AmmoConfig
     {
+        public string? Name { get; set; }
+        public string? ShortName { get; set; }
+        public List<string> Description { get; set; } = new List<string>();
         public int? Damage {  get; set; }
         public int? PenetrationPower { get; set; }
     }
@@ -9,9 +12,6 @@
     public class CustomAmmoConfig : AmmoConfig
     {
         public string? CloneFrom { get; set; }
-        public string? Name { get; set; }
-        public string? ShortName { get; set; }
-        public List<string> Description { get; set; } = new List<string>();
         public double? HandbookPriceRoubles { get; set; }
         public double? FleaPriceRoubles { get; set; }
         public string? HandbookParentId { get; set; }

@@ -61,7 +61,7 @@ namespace TTOP.Core.Systems.MultiCaliber
             return Task.CompletedTask;
         }
         
-        private bool CreateCustomBarrel(Dictionary<string, CustomBarrelConfig?>? customBarrels)
+        private bool CreateCustomBarrel(Dictionary<string, CustomBarrelConfig>? customBarrels)
         {
             bool allSuccessful = true;
             int barrelsAdded = 0;
@@ -99,6 +99,13 @@ namespace TTOP.Core.Systems.MultiCaliber
                 locals.Add("en", englishLocale);
 
                 var sourceHandbook = templateTable.Handbook.Items.FirstOrDefault(p => p.Id == sourceBarrelId);
+
+                if (sourceHandbook == null)
+                {
+                    logger.Error($"[ERROR] Barrel Id: {barrel.Key} SourceHandbook is null!");
+                    continue;
+                }
+
                 bool ableToFindPrice = templateTable.Prices.TryGetValue(sourceBarrelId, out var sourceFleaPrice);
                 var finalHandbookPrice = barrel.Value.HandbookPriceRoubles ?? sourceHandbook.Price;
                 var finalFleaPrice = barrel.Value.FleaPriceRoubles ?? sourceFleaPrice;

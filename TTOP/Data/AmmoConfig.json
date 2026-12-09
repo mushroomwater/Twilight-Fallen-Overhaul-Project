@@ -1,0 +1,459 @@
+﻿{
+  "Overrides": {
+    "54527a984bdc2d4e668b4567": {
+      "Damage": 100,
+      "PenetrationPower": 45
+    },
+    "59e6918f86f7746c9f75e849": {
+      "Damage": 200,
+      "PenetrationPower": 2
+    },
+    "59e6920f86f77411d82aa167": {
+      "Damage": 600,
+      "PenetrationPower": 145
+    }
+  },
+  "CustomAmmo": {
+    "a000000000000300ab01b001": {
+      "CloneFrom": "5fc382c1016cce60e8341b20",
+      "Name": "Winchester Super-X Power Point .300 Win Mag 150 Grain",
+      "ShortName": "WSXPP",
+      "Description": [
+        "Winchester® Super-X® Power-Point® .300 Winchester Magnum 150 Grain Centerfire Rifle Ammo has proven itself for over 60 years to function reliably in all types of environmental conditions, as well as deliver lethal terminal performance on big game. The exposed lead-tip, Power-Point bullet is constructed with a copper jacket, featuring strategically-placed notches around the jacket mouth, which initiate quick and uniform expansion for massive energy release. A tapered jacket thickness and an alloyed lead core aid to control expansion and retain weight for deep penetration; and a cannelure groove provides for a secure crimp. Super-X Power-Point rifle ammo is manufactured using precision manufacturing processes and high-quality primers, powders, and reloadable brass cases to ensure reliable ignition and consistent accuracy.",
+        "",
+        "Caliber:\t\t\t\t.300 Winchester Magnum",
+        "Brand:\t\t\t\tWinchester",
+        "Product Line:\t\t\tPower-Point",
+        "Bullet Weight:\t\t\t150gr",
+        "Velocity:\t\t\t\t3290fps",
+        "Muzzel Energy:\t\t\t3605ft-lbs",
+        "Bullet Type:\t\t\t\tPP",
+        "Ballistic Coefficient:\t\t0.294"
+      ],
+      "Damage": 75,
+      "PenetrationPower": 40,
+      "Caliber": "Caliber7.62x67B",
+      "InheritCompatibility": false
+    },
+    "a000000000000300ab01b002": {
+      "CloneFrom": "5fc382c1016cce60e8341b20",
+      "Name": "Winchester Super-X Power Point .300 Win Mag 180 Grain",
+      "ShortName": "WSXPP",
+      "Description": [
+        "Winchester® Super-X® Power-Point® .300 Winchester Magnum 180 Grain Centerfire Rifle Ammo has proven itself for over 60 years to function reliably in all types of environmental conditions, as well as deliver lethal terminal performance on big game. The exposed lead-tip, Power-Point bullet is constructed with a copper jacket, featuring strategically-placed notches around the jacket mouth, which initiate quick and uniform expansion for massive energy release. A tapered jacket thickness and an alloyed lead core aid to control expansion and retain weight for deep penetration; and a cannelure groove provides for a secure crimp. Super-X Power-Point rifle ammo is manufactured using precision manufacturing processes and high-quality primers, powders, and reloadable brass cases to ensure reliable ignition and consistent accuracy.",
+        "",
+        "Caliber:\t\t\t\t.300 Winchester Magnum",
+        "Brand:\t\t\t\tWinchester",
+        "Product Line:\t\t\tPower-Point",
+        "Bullet Weight:\t\t\t180gr",
+        "Velocity:\t\t\t\t2960fps",
+        "Muzzel Energy:\t\t\t3501ft-lbs",
+        "Bullet Type:\t\t\t\tPP",
+        "Ballistic Coefficient:\t\t0.438"
+      ],
+      "Damage": 75,
+      "PenetrationPower": 40,
+      "Caliber": "Caliber7.62x67B",
+      "InheritCompatibility": false
+    },
+    "a000000000000300ab01b003": {
+      "CloneFrom": "5fc382c1016cce60e8341b20",
+      "Name": "Winchester Deer Season XP .300 Win Mag 150 Grain",
+      "ShortName": "WDSXP",
+      "Description": [
+        "Winchester® designed their Deer Season XP™ .300 Win Mag 150 Grain Centerfire Rifle Ammo specifically for hunting whitetail deer — America's most popular big game animal. Winchester uses the XP (Extreme Point™) bullet in this premium rifle ammunition that puts deer down instantly. The XP bullet has a high ballistic coefficient polymer tip for flat trajectory, but unique to the XP is that it has a much wider diameter where the polymer tip meets the jacket. The wider impact diameter hits hard and initiates expansion rapidly in the first 5-6 inches creating a large wound channel all the way though the animal. A tapered jacket reduces the risk of over expansion. Winchester Deer Season XP .300 Win Mag 150 Grain Centerfire Rifle Ammo is loaded with premium powders, brass, and primers under tight quality control to give you reliable ammunition you can count on.",
+        "",
+        "Caliber:\t\t\t\t.300 Winchester Magnum",
+        "Brand:\t\t\t\tWinchester",
+        "Product Line:\t\t\tDeer Season XP",
+        "Bullet Weight:\t\t\t150gr",
+        "Velocity:\t\t\t\t3260fps",
+        "Muzzel Energy:\t\t\t3539ft-lbs",
+        "Bullet Type:\t\t\t\tXP",
+        "Ballistic Coefficient:\t\t0.392"
+      ],
+      "Damage": 75,
+      "PenetrationPower": 40,
+      "Caliber": "Caliber7.62x67B",
+      "InheritCompatibility": false
+    },
+    "a000000000000300ab01b004": {
+      "CloneFrom": "5fc382c1016cce60e8341b20",
+      "Name": "Winchester Deer Season XP .300 Win Mag 180 Grain",
+      "ShortName": "WDSXP",
+      "Description": [
+        "Designed for America's most popular big-game animal, Winchester® Deer Season XP™ .300 Winchester Magnum 180 Grain Centerfire Rifle Ammo delivers devastating results to help you punch your tag. The XP (Extreme Point) bullet features a high-BC polymer tip for flat trajectory and a wide-diameter base that initiates rapid expansion to create a lethal wound channel. The tapered jacket reduces the risk of over-expansion. Winchester Deer Season XP is loaded with premium powders, brass, and primers under tight quality control to provide the ultimate in reliability.",
+        "",
+        "Caliber:\t\t\t\t.300 Winchester Magnum",
+        "Brand:\t\t\t\tWinchester",
+        "Product Line:\t\t\tDeer Season XP",
+        "Bullet Weight:\t\t\t180gr",
+        "Velocity:\t\t\t\t2950fps",
+        "Muzzel Energy:\t\t\t3478ft-lbs",
+        "Bullet Type:\t\t\t\tXP",
+        "Ballistic Coefficient:\t\t0.422"
+      ],
+      "Damage": 75,
+      "PenetrationPower": 40,
+      "Caliber": "Caliber7.62x67B",
+      "InheritCompatibility": false
+    },
+    "a000000000000300ab01b005": {
+      "CloneFrom": "5fc382c1016cce60e8341b20",
+      "Name": "Winchester Deer Season Copper Impact .300 Win Mag 150 Grain",
+      "ShortName": "WDSCI",
+      "Description": [
+        "The Winchester® Deer Season XP Copper Impact .300 Winchester Magnum 150 Grain Centerfire Rifle Ammo features an extreme point, solid-copper bullet unleashing an oversized impact diameter. Expect quick knockdown power from the bullet's superior impact trauma and efficient energy transfer. Large-diameter polymer tip accelerates bullet expansion, while the red color easily differentiates it from standard Deer Season XP loads. Solid copper improves weight retention for deep penetration, combining with the hollow-nose cavity for highly lethal performance. A streamlined ballistic profile and boattail ensures a flat-shooting trajectory.",
+        "",
+        "Caliber:\t\t\t\t.300 Winchester Magnum",
+        "Brand:\t\t\t\tWinchester",
+        "Product Line:\t\t\tCopper Impact",
+        "Bullet Weight:\t\t\t150gr",
+        "Velocity:\t\t\t\t3260fps",
+        "Muzzel Energy:\t\t\t3539ft-lbs",
+        "Bullet Type:\t\t\t\tPTBT",
+        "Ballistic Coefficient:\t\t0.387"
+      ],
+      "Damage": 75,
+      "PenetrationPower": 40,
+      "Caliber": "Caliber7.62x67B",
+      "InheritCompatibility": false
+    },
+    "a000000000000300ab01b006": {
+      "CloneFrom": "5fc382c1016cce60e8341b20",
+      "Name": "Winchester Deer Season Copper Impact .300 Win Mag 180 Grain",
+      "ShortName": "WDSCI",
+      "Description": [
+        "The Winchester® Deer Season XP Copper Impact .300 Winchester Magnum 180 Grain Centerfire Rifle Ammo features an extreme point, solid-copper bullet unleashing an oversized impact diameter. Expect quick knockdown power from the bullet's superior impact trauma and efficient energy transfer. Large-diameter polymer tip accelerates bullet expansion, while the red color easily differentiates it from standard Deer Season XP loads. Solid copper improves weight retention for deep penetration, combining with the hollow-nose cavity for highly lethal performance. A streamlined ballistic profile and boattail ensures a flat-shooting trajectory.",
+        "",
+        "Caliber:\t\t\t\t.300 Winchester Magnum",
+        "Brand:\t\t\t\tWinchester",
+        "Product Line:\t\t\tCopper Impact",
+        "Bullet Weight:\t\t\t180gr",
+        "Velocity:\t\t\t\t2950fps",
+        "Muzzel Energy:\t\t\t3478ft-lbs",
+        "Bullet Type:\t\t\t\tPTBT",
+        "Ballistic Coefficient:\t\t0.470"
+      ],
+      "Damage": 75,
+      "PenetrationPower": 40,
+      "Caliber": "Caliber7.62x67B",
+      "InheritCompatibility": false
+    },
+    "a000000000000300ab01b007": {
+      "CloneFrom": "5fc382c1016cce60e8341b20",
+      "Name": "Winchester Ballistic Silver Tip .300 Win Mag 180 Grain",
+      "ShortName": "WBST",
+      "Description": [
+        "Winchester® Ballistic Silvertip™ .300 Winchester Magnum 180 Grain Centerfire Rifle Ammo delivers outstanding long-range performance with sleek, aerodynamic bullets that expand rapidly with massive knock-down power. The Ballistic Silvertip bullet utilizes a polymer tip and a boattail base to minimize bullet drop and wind drift at long range; a tapered, copper jacket over the lead core controls expansion to enhance weight retention for consistent penetration. A Lubalox®, black oxide, bullet coating reduces barrel fouling for precise and repetitive accuracy over the long run. Winchester Ballistic Silvertip Rifle Ammo comes loaded in nickel-plated brass cases for corrosion resistance, and reliable feeding and extraction. Made in USA.",
+        "",
+        "Caliber:\t\t\t\t.300 Winchester Magnum",
+        "Brand:\t\t\t\tWinchester",
+        "Product Line:\t\t\tBallistic Silver Tip",
+        "Bullet Weight:\t\t\t180gr",
+        "Velocity:\t\t\t\t2950fps",
+        "Muzzel Energy:\t\t\t3478ft-lbs",
+        "Bullet Type:\t\t\t\tPTBT",
+        "Ballistic Coefficient:\t\t0.507"
+      ],
+      "Damage": 75,
+      "PenetrationPower": 40,
+      "Caliber": "Caliber7.62x67B",
+      "InheritCompatibility": false
+    },
+    "a000000000000300ab02b001": {
+      "CloneFrom": "5fc382c1016cce60e8341b20",
+      "Name": "Barnes Percision Match OTM BT .300 Win Mag 220 Grain",
+      "ShortName": "BPMOTM",
+      "Description": [
+        "Barnes® Precision Match OTM BT .300 Winchester Magnum 220 Grain Rifle Ammo has match grade OTM (Open Tip Match) projectiles, featuring lead cores, copper jackets, long boat tails, and super high ballistic coefficients (BC). High ballistic coefficients flatten trajectory, reduce wind drift, and retain velocity enhancing the shooter's ability to hit targets an ultra long range. Barnes manufactures Precision Match Centerfire Rifle Ammo exact quality standards to eliminate variables that cause inconsistencies, resulting in consistent accuracy from one box to the next.",
+        "",
+        "Caliber:\t\t\t\t.300 Winchester Magnum",
+        "Brand:\t\t\t\tBarnes",
+        "Product Line:\t\t\tPercision Match",
+        "Bullet Weight:\t\t\t220gr",
+        "Velocity:\t\t\t\t2775fps",
+        "Muzzel Energy:\t\t\t3763ft-lbs",
+        "Bullet Type:\t\t\t\tBT",
+        "Ballistic Coefficient:\t\t0.611"
+      ],
+      "Damage": 75,
+      "PenetrationPower": 40,
+      "Caliber": "Caliber7.62x67B",
+      "InheritCompatibility": false
+    },
+    "a000000000000300ab02b002": {
+      "CloneFrom": "5fc382c1016cce60e8341b20",
+      "Name": "Barnes Harvest Collection .300 Win Mag 180 Grain",
+      "ShortName": "BHC",
+      "Description": [
+        "The Harvest Collection by Barnes is the ultimate in thin-skinned game hunting ammunition. Powered by Sierra’s revolutionary Tipped GameKing, it delivers unmatched accuracy and devastating terminal performance with every shot. Backed by Barnes’ uncompromising loading standards, this ammo doesn’t just meet expectations – it obliterates them. ",
+        "",
+        "Caliber:\t\t\t\t.300 Winchester Magnum",
+        "Brand:\t\t\t\tBarnes",
+        "Product Line:\t\t\tHarvest",
+        "Bullet Weight:\t\t\t180gr",
+        "Velocity:\t\t\t\t2960fps",
+        "Muzzel Energy:\t\t\t3503ft-lbs",
+        "Bullet Type:\t\t\t\tPTBT",
+        "Ballistic Coefficient:\t\t0.547"
+      ],
+      "Damage": 75,
+      "PenetrationPower": 40,
+      "Caliber": "Caliber7.62x67B",
+      "InheritCompatibility": false
+    },
+    "a000000000000300ab02b003": {
+      "CloneFrom": "5fc382c1016cce60e8341b20",
+      "Name": "Barnes VOR-TX Rifle TTSX .300 Win Mag 165 Grain",
+      "ShortName": "BVR",
+      "Description": [
+        "These all-copper bullets provide destructive power, double-diameter expansion, maximum weight retention, and devastating energy transfer – all with excellent accuracy.",
+        "",
+        "Caliber:\t\t\t\t.300 Winchester Magnum",
+        "Brand:\t\t\t\tBarnes",
+        "Product Line:\t\t\tVortex Rifle",
+        "Bullet Weight:\t\t\t165gr",
+        "Velocity:\t\t\t\t3120fps",
+        "Muzzel Energy:\t\t\t3567ft-lbs",
+        "Bullet Type:\t\t\t\tTTSX BT",
+        "Ballistic Coefficient:\t\t0.442"
+      ],
+      "Damage": 75,
+      "PenetrationPower": 40,
+      "Caliber": "Caliber7.62x67B",
+      "InheritCompatibility": false
+    },
+    "a000000000000300ab02b004": {
+      "CloneFrom": "5fc382c1016cce60e8341b20",
+      "Name": "Barnes VOR-TX Rifle TTSX .300 Win Mag 150 Grain",
+      "ShortName": "BVR",
+      "Description": [
+        "These all-copper bullets provide destructive power, double-diameter expansion, maximum weight retention, and devastating energy transfer – all with excellent accuracy.",
+        "",
+        "Caliber:\t\t\t\t.300 Winchester Magnum",
+        "Brand:\t\t\t\tBarnes",
+        "Product Line:\t\t\tVortex Rifle",
+        "Bullet Weight:\t\t\t150gr",
+        "Velocity:\t\t\t\t3285fps",
+        "Muzzel Energy:\t\t\t3595ft-lbs",
+        "Bullet Type:\t\t\t\tTTSX BT",
+        "Ballistic Coefficient:\t\t0.420"
+      ],
+      "Damage": 75,
+      "PenetrationPower": 40,
+      "Caliber": "Caliber7.62x67B",
+      "InheritCompatibility": false
+    },
+    "a000000000000300ab02b005": {
+      "CloneFrom": "5fc382c1016cce60e8341b20",
+      "Name": "Barnes VOR-TX Rifle TTSX .300 Win Mag 180 Grain",
+      "ShortName": "BVR",
+      "Description": [
+        "These all-copper bullets provide destructive power, double-diameter expansion, maximum weight retention, and devastating energy transfer – all with excellent accuracy.",
+        "",
+        "Caliber:\t\t\t\t.300 Winchester Magnum",
+        "Brand:\t\t\t\tBarnes",
+        "Product Line:\t\t\tVortex Rifle",
+        "Bullet Weight:\t\t\t180gr",
+        "Velocity:\t\t\t\t2960fps",
+        "Muzzel Energy:\t\t\t3503ft-lbs",
+        "Bullet Type:\t\t\t\tTTSX BT",
+        "Ballistic Coefficient:\t\t0.484"
+      ],
+      "Damage": 75,
+      "PenetrationPower": 40,
+      "Caliber": "Caliber7.62x67B",
+      "InheritCompatibility": false
+    },
+    "a000000000000300ab02b006": {
+      "CloneFrom": "5fc382c1016cce60e8341b20",
+      "Name": "Barnes VOR-TX LR LRX .300 Win Mag 190 Grain",
+      "ShortName": "BVLR",
+      "Description": [
+        "This ammunition is loaded with premium all-copper Barnes LRX bullets specially designed not only for precision at long range but unrivaled on-game effectiveness at every range.",
+        "",
+        "Caliber:\t\t\t\t.300 Winchester Magnum",
+        "Brand:\t\t\t\tBarnes",
+        "Product Line:\t\t\tVOR-TX LRX",
+        "Bullet Weight:\t\t\t190gr",
+        "Velocity:\t\t\t\t2880fps",
+        "Muzzel Energy:\t\t\t3500ft-lbs",
+        "Bullet Type:\t\t\t\tLRX BT",
+        "Ballistic Coefficient:\t\t0.499"
+      ],
+      "Damage": 75,
+      "PenetrationPower": 40,
+      "Caliber": "Caliber7.62x67B",
+      "InheritCompatibility": false
+    },
+    "a000000000000300ab02b007": {
+      "CloneFrom": "5fc382c1016cce60e8341b20",
+      "Name": "Barnes VOR-TX RR TTSX .300 Win Mag 130 Grain",
+      "ShortName": "BVLRR",
+      "Description": [
+        "VOR-TX RR offers the same massive expansion, deep penetration and devastating on-game results you’ve come to expect from Barnes all-copper bullets, now available in reduced recoil loads. This all-new line of ammunition features our legendary Tipped TSX bullet optimized specifically for VOR-TX RR and its muzzle velocity range. Designed for young hunters and anyone who prefers lighter recoil, Barnes VOR-TX RR delivers all of the benefits of the world’s most effective all-copper hunting bullet with maximum expansion, penetration and terminal performance out to 300 yards. It’s 100% of the confidence you need, and less of the felt recoil you don’t.",
+        "",
+        "Caliber:\t\t\t\t.300 Winchester Magnum",
+        "Brand:\t\t\t\tBarnes",
+        "Product Line:\t\t\tVOR-TX RR",
+        "Bullet Weight:\t\t\t130gr",
+        "Velocity:\t\t\t\t2910fps",
+        "Muzzel Energy:\t\t\t2455ft-lbs",
+        "Bullet Type:\t\t\t\tTTSX BT",
+        "Ballistic Coefficient:\t\t0.337"
+      ],
+      "Damage": 75,
+      "PenetrationPower": 40,
+      "Caliber": "Caliber7.62x67B",
+      "InheritCompatibility": false
+    },
+    "a000000000000300ab03b001": {
+      "CloneFrom": "5fc382c1016cce60e8341b20",
+      "Name": "Buffalo-Barnes Premium Supercharged .300 Win Mag 180 Grain",
+      "ShortName": "BBPS",
+      "Description": [
+        "Buffalo Bore is world famous for producing high-grade centerfire rifle ammo for big-game hunting. Buffalo Bore .300 Winchester Magnum 180 Grain Centerfire Rifle Ammo comes in a wide range of bullet types and powder charges, from +P loads in standard calibers to super-heavy hard-cast bullets loaded in non-standard cartridges you can't find anywhere else. All ammunition is field-tested in over-the-counter firearms, just like you use—not test barrels.",
+        "",
+        "Caliber:\t\t\t\t.300 Winchester Magnum",
+        "Brand:\t\t\t\tBuffalo Bore",
+        "Product Line:\t\t\tPremium Supercharged",
+        "Bullet Weight:\t\t\t180gr",
+        "Velocity:\t\t\t\t3100fps",
+        "Muzzel Energy:\t\t\t3840ft-lbs",
+        "Bullet Type:\t\t\t\tTTSX BT",
+        "Ballistic Coefficient:\t\t0.484"
+      ],
+      "Damage": 75,
+      "PenetrationPower": 40,
+      "Caliber": "Caliber7.62x67B",
+      "InheritCompatibility": false
+    },
+    "a000000000000300ab04b001": {
+      "CloneFrom": "5fc382c1016cce60e8341b20",
+      "Name": "Federal Premium Terminal Accent .300 Win Mag 175 Grain",
+      "ShortName": "FPTA",
+      "Description": [
+        "Federal Premium® Terminal Ascent™ .300 Win Mag 175 Grain Centerfire Rifle Ammo offers hard-hitting performance and precision accuracy. Terminal Ascent is loaded with a bonded jacket featuring a Slipstream® polymer tip. This precision ammunition delivers deep penetration on close targets while generating consistent expansion at lower, long-range velocities. AccuChannel® groove technology offers improved accuracy with minimal drag. The long, narrow profile delivers an extremely high ballistic coefficient.",
+        "",
+        "Caliber:\t\t\t\t.300 Winchester Magnum",
+        "Brand:\t\t\t\tFederal Premium",
+        "Product Line:\t\t\tTerminal Accent",
+        "Bullet Weight:\t\t\t175gr",
+        "Velocity:\t\t\t\t3030fps",
+        "Muzzel Energy:\t\t\t3567ft-lbs",
+        "Bullet Type:\t\t\t\tBT",
+        "Ballistic Coefficient:\t\t0.520"
+      ],
+      "Damage": 75,
+      "PenetrationPower": 40,
+      "Caliber": "Caliber7.62x67B",
+      "InheritCompatibility": false
+    },
+    "a000000000000300ab04b002": {
+      "CloneFrom": "5fc382c1016cce60e8341b20",
+      "Name": "Federal Premium Terminal Accent .300 Win Mag 200 Grain",
+      "ShortName": "FPTA",
+      "Description": [
+        "Federal Premium® Terminal Ascent™ .300 Win Mag 175 Grain Centerfire Rifle Ammo offers hard-hitting performance and precision accuracy. Terminal Ascent is loaded with a bonded jacket featuring a Slipstream® polymer tip. This precision ammunition delivers deep penetration on close targets while generating consistent expansion at lower, long-range velocities. AccuChannel® groove technology offers improved accuracy with minimal drag. The long, narrow profile delivers an extremely high ballistic coefficient.",
+        "",
+        "Caliber:\t\t\t\t.300 Winchester Magnum",
+        "Brand:\t\t\t\tFederal Premium",
+        "Product Line:\t\t\tTerminal Accent",
+        "Bullet Weight:\t\t\t200gr",
+        "Velocity:\t\t\t\t2810fps",
+        "Muzzel Energy:\t\t\t3506ft-lbs",
+        "Bullet Type:\t\t\t\tBT",
+        "Ballistic Coefficient:\t\t0.608"
+      ],
+      "Damage": 75,
+      "PenetrationPower": 40,
+      "Caliber": "Caliber7.62x67B",
+      "InheritCompatibility": false
+    },
+    "a000000000000300ab04b003": {
+      "CloneFrom": "5fc382c1016cce60e8341b20",
+      "Name": "Federal Premium Vital-Shok Trophy Bonded Tip .300 Win Mag 165 Grain",
+      "ShortName": "FPVST",
+      "Description": [
+        "Federal Premium® Vital-Shok® Trophy Bonded® Tip .300 Winchester Magnum 165 Grain Rifle Ammo is designed to shoot flat and expand reliably at long range, yet still hold together at short range when the bullet impacts at high velocity. Built on the famous Trophy Bonded Bear Claw® bullet platform, the Trophy Bonded Tip bullet has a pure lead core bonded to the jacket and a solid shank to deliver deep penetration and high weight retention. The polymer tip and external skiving on the jacket initiate expansion, even at long range, lower velocities. The pointy, aerodynamic polymer tip and the bullet's boat-tail design enhance ballistic coefficient, which means a higher retained velocity, more energy downrange, and of course a flatter trajectory. A series of concentric rings around the bullet's shank reduce friction in the bore and provide a place for the displaced metal to move as the rifling engraves the bullet; this well-proven concept improves accuracy and reduces chamber pressure as well as fouling. Federal Premium® Vital-Shok® Trophy Bonded® Tip Rifle Ammo is technically advanced ammunition made for serious big game hunting.",
+        "",
+        "Caliber:\t\t\t\t.300 Winchester Magnum",
+        "Brand:\t\t\t\tFederal Premium",
+        "Product Line:\t\t\tVital-Shok",
+        "Bullet Weight:\t\t\t165gr",
+        "Velocity:\t\t\t\t3050fps",
+        "Muzzel Energy:\t\t\t3408ft-lbs",
+        "Bullet Type:\t\t\t\tPTBT",
+        "Ballistic Coefficient:\t\t0.450"
+      ],
+      "Damage": 75,
+      "PenetrationPower": 40,
+      "Caliber": "Caliber7.62x67B",
+      "InheritCompatibility": false
+    },
+    "a0000000000006548a01b001": {
+      "CloneFrom": "5e023e6e34d52a55c3304f71",
+      "Name": "Sig Sauer Marksman Hunter 6.5 Creedmoor 130 Grain",
+      "ShortName": "SSMH",
+      "Description": [
+        "The new Marksman Hunter ammunition was designed with the practical hunter in mind. Precision-loaded for competition-level accuracy at long range, these rounds will be your reliable companion in the field. The boat tail design reduces drag, ensuring a flatter trajectory and less wind drift - for those moments when precision really counts. Each bullet features a thick jacket for consistent performance on medium game, with a skived bullet nose to ensure consistent expansion, delivering the power you need.",
+        "",
+        "Caliber:\t\t\t\t6.5mm Creedmoor",
+        "Brand:\t\t\t\tSig Sauer",
+        "Product Line:\t\t\tMarksman Hunter",
+        "Bullet Weight:\t\t\t130gr",
+        "Velocity:\t\t\t\t2820fps",
+        "Muzzel Energy:\t\t\t2295ft-lbs",
+        "Bullet Type:\t\t\t\tHPBT",
+        "Ballistic Coefficient:\t\t0.410"
+      ],
+      "Damage": 75,
+      "PenetrationPower": 40,
+      "Caliber": "Caliber6.5x48",
+      "InheritCompatibility": false
+    },
+    "a0000000000006548a02b001": {
+      "CloneFrom": "5e023e6e34d52a55c3304f71",
+      "Name": "Berger Elite Hunter 6.5 Creedmoor 140 Grain",
+      "ShortName": "BEH",
+      "Description": [
+        "Berger’s 6.5 Creedmoor 140 Grain Elite Hunter rifle ammunition is designed for hunting mid-sized game, such as white tail deer. The 140 Grain Elite Hunter provides a ballistic advantage over all others when loaded in the Creedmoor. Known for its accuracy and reliability, the 6.5 Creedmoor has re-written the books on long range shooting and has become a top choice for competitive shooters in several disciplines such as Precision Rifle Series (PRS), National Rifle League (NRL), and CMP/NRA Long Range. Hunters recognize that the 6.5 Creedmoor offers an outstanding balance of exterior ballistics, terminal performance, and optimal recoil for their use in the field.",
+        "",
+        "Caliber:\t\t\t\t6.5mm Creedmoor",
+        "Brand:\t\t\t\tBerger",
+        "Product Line:\t\t\tElite Hunter",
+        "Bullet Weight:\t\t\t140gr",
+        "Velocity:\t\t\t\t2750fps",
+        "Muzzel Energy:\t\t\t2351ft-lbs",
+        "Bullet Type:\t\t\t\tJHP BT",
+        "Ballistic Coefficient:\t\t0.606"
+      ],
+      "Damage": 75,
+      "PenetrationPower": 40,
+      "Caliber": "Caliber6.5x48",
+      "InheritCompatibility": false
+    },
+    "a000000000000300ac01b001": {
+      "CloneFrom": "5fc382c1016cce60e8341b20",
+      "Name": "Berger Hybrid Target .300 Norma Magnum 215 Grain",
+      "ShortName": "BHT",
+      "Description": [
+        "Berger’s 300 Norma Magnum 215 Grain Hybrid OTM Tactical rifle ammunition was purpose built to meet and exceed the accuracy and reliability requirements of elite special forces units around the world. The 300 Norma Magnum first picked up momentum as an Extreme Long Range shooting favorite, but became more and more popular as special forces programs began to see the potential of this cartridge in both sniper rifle platforms and belt-fed guns.\n\nThe 30 Caliber 215gr Hybrid Rifle Bullet utilizes Berger’s industry-leading hybrid ogive, which blends tangent and secant designs to optimize efficiency, reduce wind-drift, and minimize sensitivity to seating depth. The 215 Grain weight allows for slightly more velocity over the 230 Grain counterpart at a cost of BC. The Hybrid Target Rifle Bullets are competition proven and a favorite amongst today’s top long range competition shooters. Made with J4 Precision Jackets, the Hybrid’s like all other Berger Rifle Bullets, have exacting tolerance and near perfect construction.",
+        "",
+        "Caliber:\t\t\t\t.300 Norma Magnum",
+        "Brand:\t\t\t\tBerger",
+        "Product Line:\t\t\tOTM Tactical",
+        "Bullet Weight:\t\t\t215gr",
+        "Velocity:\t\t\t\t3010fps",
+        "Muzzel Energy:\t\t\t4346ft-lbs",
+        "Bullet Type:\t\t\t\tOTM",
+        "Ballistic Coefficient:\t\t0.691"
+      ],
+      "Damage": 75,
+      "PenetrationPower": 40,
+      "Caliber": "Caliber7.62x64",
+      "InheritCompatibility": false
+    }
+  }
+}

@@ -1,0 +1,21 @@
+﻿{
+  "OverwriteBarrels": {
+    "67405e3b83ac5c69ae025406": {
+      "Caliber": "Caliber7.62x64"
+    },
+    "67405d760098dcb5940ea1a6": {
+      "Caliber": "Caliber762x51"
+    }
+  },
+  "CustomBarrels": {
+    "ab00000000000300ab01b001": {
+      "CloneFrom": "67405e3b83ac5c69ae025406",
+      "Name": "M10 27\" .300WM",
+      "ShortName": "M10 27\"",
+      "Description": [
+        "barrel_trg_sako_m10_685mm_86x70"
+      ],
+      "Caliber": "Caliber7.62x67B"
+    }
+  }
+}

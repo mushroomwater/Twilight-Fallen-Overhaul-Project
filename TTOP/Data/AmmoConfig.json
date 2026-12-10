@@ -1,5 +1,23 @@
 ﻿{
   "Overrides": {
+    // 4.6x30mm
+    "5ba2678ad4351e44f824b344": {
+      "Name": null,
+      "ShortName": null,
+      "Description": [
+        "A 4.6x30mm NATO FMJ SX cartridge with a 2.6 gram lead-antimony alloy core bullet with a brass full metal jacket (FMJ) in a brass case. This cartridge was developed for general military use, but the ballistic capabilities of its bullet allow it to pierce basic and intermediate ballistic body protections, however, due to its design, it has a high bounce probability off various surfaces.",
+        "",
+        "Caliber:\t\t\t\t4.6x30mm NATO",
+        "Designer:\t\t\t\tRUAG",
+        "Bullet Weight:\t\t\t40gr",
+        "Velocity:\t\t\t\t2000fps",
+        "Muzzel Energy:\t\t\t472ft-lbs",
+        "Bullet Type:\t\t\t\tFMJ",
+        "Ballistic Coefficient:\t\t0.179"
+      ],
+      "Damage": null,
+      "PenetrationPower": null
+    },
     // 5.56x45mmNATO
     "54527a984bdc2d4e668b4567": {
       "Name": null,
@@ -47,7 +65,7 @@
         "Velocity:\t\t\t\t2990fps",
         "Muzzel Energy:\t\t\t1264ft-lbs",
         "Bullet Type:\t\t\t\tFMJBT",
-        "Tracer Colour:\t\t\t\tRed",
+        "Tracer Colour:\t\t\tRed",
         "Ballistic Coefficient:\t\t0.3"
       ],
       "Damage": null,
@@ -65,7 +83,7 @@
         "Velocity:\t\t\t\t3100fps",
         "Muzzel Energy:\t\t\t1187ft-lbs",
         "Bullet Type:\t\t\t\tFMJBT",
-        "Tracer Colour:\t\t\t\tRed",
+        "Tracer Colour:\t\t\tRed",
         "Ballistic Coefficient:\t\t0.330"
       ],
       "Damage": null,
@@ -106,18 +124,89 @@
       "PenetrationPower": null
     },
     "59e6920f86f77411d82aa167": {
+      "Name": "UMC Centerfire Rifle, .223 Rem 55 Grain",
+      "ShortName": "UMCFMJ",
+      "Description": [
+        "MORE THAN A CENTURY BEHIND EVERY ROUND. Since the Union Metallic Cartridge Company began making ammunition in 1867, UMC has helped generations of American shooters spend more time behind the trigger. Today, UMC Rifle carries that tradition forward with dependable, American-made ammunition at a value built for volume. Available in popular cartridges and multiple bullet styles, it is ready for training, target shooting and varmint hunting.",
+        "",
+        "Caliber:\t\t\t\t.223 Remington",
+        "Brand:\t\t\t\tRemington",
+        "Product Line:\t\t\tUMC Centerfire Rifle",
+        "Bullet Weight:\t\t\t55gr",
+        "Velocity:\t\t\t\t3240fps",
+        "Muzzel Energy:\t\t\t1282ft-lbs",
+        "Bullet Type:\t\t\t\tFMJ",
+        "Ballistic Coefficient:\t\t0.202"
+      ],
+      "Damage": null,
+      "PenetrationPower": null
+    },
+    "59e6927d86f77411da468256": {
+      "Name": "UMC Centerfire Rifle, .223 Rem 50 Grain",
+      "ShortName": "UMCJHP",
+      "Description": [
+        "MORE THAN A CENTURY BEHIND EVERY ROUND. Since the Union Metallic Cartridge Company began making ammunition in 1867, UMC has helped generations of American shooters spend more time behind the trigger. Today, UMC Rifle carries that tradition forward with dependable, American-made ammunition at a value built for volume. Available in popular cartridges and multiple bullet styles, it is ready for training, target shooting and varmint hunting.",
+        "",
+        "Caliber:\t\t\t\t.223 Remington",
+        "Brand:\t\t\t\tRemington",
+        "Product Line:\t\t\tUMC Centerfire Rifle",
+        "Bullet Weight:\t\t\t50gr",
+        "Velocity:\t\t\t\t3425fps",
+        "Muzzel Energy:\t\t\t1302ft-lbs",
+        "Bullet Type:\t\t\t\tJHP",
+        "Ballistic Coefficient:\t\t0.192"
+      ],
+      "Damage": null,
+      "PenetrationPower": null
+    },
+    "5c0d5ae286f7741e46554302": {
+      "Name": "Nosler Varmagenddon FB Tipped .223 Rem 55gr",
+      "ShortName": "NVFBT",
+      "Description": [
+        "Nosler Varmageddon® ammunition is loaded with Nosler Varmageddon® bullets, delivering high velocities and exceptional terminal performance on varmints at all practical ranges. The bullet’s special lead-alloy core combines with the copper-alloy jacket to violently expand upon impact while the flat base design brings you bench-rest accuracy. Created for the high-volume varmint shooter, Nosler Varmageddon® ammunition provides Nosler’s legendary quality and accuracy at an economical price.",
+        "",
+        "Caliber:\t\t\t\t5.56x45NATO",
+        "Designer:\t\t\t\tFN Herstal",
+        "Bullet Weight:\t\t\t55gr",
+        "Velocity:\t\t\t\t3100fps",
+        "Muzzel Energy:\t\t\t1173ft-lbs",
+        "Bullet Type:\t\t\t\tFBPT",
+        "Ballistic Coefficient:\t\t0.255"
+      ],
+      "Damage": null,
+      "PenetrationPower": null
+    },
+    "60194943740c5d77f6705eea": {
       "Name": null,
       "ShortName": null,
       "Description": [
-        "A 5.56x45mm NATO MK 255 Mod 0 (RRLP) cartridge with a 4 gram bullet with a copper/polymer composite core with a copper jacket, in a brass case. This cartridge was designed under the name of RRLP (Reduced Ricochet Limited Penetration) in order to substantially reduce collateral damage from ricochets and over-piercing during training and close-quarters operations, as well as providing a significant stopping power effect.",
+        "A 5.56x45mm NATO MK 318 Mod 0 (SOST) cartridge with a 4 gram open-point bullet with a lead core over a copper base with a copper jacket, in a brass case. The cartridge was specially designed for the United States Marine Corps, under the name SOST (Special Operations Science and Technology) to provide penetration of objects with low structural strength and provide a considerable stopping power effect, even being able of piercing basic ballistic body protections.",
         "",
         "Caliber:\t\t\t\t5.56x45NATO",
-        "Designer:\t\t\t\tNSWC",
+        "Designer:\t\t\t\tNSWCCD/USSOCOM & ATK",
         "Bullet Weight:\t\t\t62gr",
-        "Velocity:\t\t\t\t3070fps",
-        "Muzzel Energy:\t\t\t1297ft-lbs",
-        "Bullet Type:\t\t\t\tFMJBT",
-        "Ballistic Coefficient:\t\t0.305"
+        "Velocity:\t\t\t\t2975fps",
+        "Muzzel Energy:\t\t\t1235ft-lbs",
+        "Bullet Type:\t\t\t\tOTBT",
+        "Ballistic Coefficient:\t\t0.306"
+      ],
+      "Damage": null,
+      "PenetrationPower": null
+    },
+    // Needs barrel wear penalties, MOA should be 2-3, low damage
+    "601949593ae8f707c4608daa": {
+      "Name": null,
+      "ShortName": null,
+      "Description": [
+        "A 5.56x45mm NATO SSA AP cartridge with a two-part armor-piercing projectile, the bullet consists of a sabot and a tungsten carbide penetrator body, in a brass case. This bullet was designed to surpass the one used in the 5.56x45mm NATO M995 cartridge in regard to its penetration capabilities, thanks to its muzzle velocity and peculiar design, it is capable of piercing basic and intermediate ballistic body protections, in addition to providing outstanding results against some modern specialized protection models, however, due to its design, it has a high bounce probability on various surfaces.",
+        "",
+        "Caliber:\t\t\t\t5.56x45NATO",
+        "Designer:\t\t\t\tSSA",
+        "Bullet Weight:\t\t\t43gr",
+        "Velocity:\t\t\t\t3680fps",
+        "Muzzel Energy:\t\t\t1263ft-lbs",
+        "Bullet Type:\t\t\t\tSLAP",
+        "Ballistic Coefficient:\t\t0.254"
       ],
       "Damage": null,
       "PenetrationPower": null

@@ -6,11 +6,9 @@ using SPTarkov.Server.Core.Models.Enums;
 using SPTarkov.Server.Core.Models.Spt.Mod;
 using SPTarkov.Server.Core.Models.Spt.Tables;
 using SPTarkov.Server.Core.Services.Modding.Custom;
-using System.Xml.Serialization;
 using TTOP.Core.Configs;
 using TTOP.Core.Configs.Databases;
 using TTOP.Core.Tools;
-using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace TTOP.Core.Systems.MultiCaliber
 {
@@ -48,12 +46,19 @@ namespace TTOP.Core.Systems.MultiCaliber
 
                 foreach (var entry in barrel.OverwriteBarrels)
                 {
+                    ApplyConflictConfiguration(entry.Key, entry.Value);
                     logger.Success($"[SUCCESS] Barrel ID: {entry.Key}\n Caliber: {entry.Value.Caliber}\nCompatible Ammo count {entry.Value.CompatibleAmmo.Count}");
                 }
 
                 foreach (var entry in barrel.CustomBarrels)
                 {
+                    ApplyConflictConfiguration(entry.Key, entry.Value);
                     logger.Success($"[SUCCESS] Barrel ID: {entry.Key}\n Caliber: {entry.Value.Caliber}\nCompatible Ammo count {entry.Value.CompatibleAmmo.Count}");
+                }
+
+                foreach (var entry in barrel.ItemConflicts)
+                {
+                    ApplyConflictConfigurationItem(entry.Key, entry.Value);
                 }
             }
 
@@ -196,6 +201,42 @@ namespace TTOP.Core.Systems.MultiCaliber
             {
                 compatibility.InheritSlotCompatibility(entry.Value.Properties?.Slots, sourceBarrelId, customBarrelId);
             }
+        }
+
+        private void ApplyConflictConfiguration(string itemTemplateId, OverwriteBarrel config)
+        {
+            if (!itemValidator.TryGetItemOfCategory(itemTemplateId, BaseClasses.BARREL, out var item))
+            {
+                logger.Error($"[ERROR] Unable to find item {itemTemplateId}!");
+                return;
+            }
+
+            if (item?.Properties == null)
+            {
+                logger.Error($"[ERROR] Item {itemTemplateId} has no properties!");
+                return;
+            }
+
+            logger.Info($"Number of conflicting items: {item.Properties.ConflictingItems.Count}");
+            compatibility.ItemConflictDecide(config.ConflictingItemsToRemove, item.Properties.ConflictingItems);
+            logger.Info($"Number of conflicting items: {item.Properties.ConflictingItems.Count}");
+        }
+
+        private void ApplyConflictConfigurationItem(string itemTemplateId, List<string>? conflictingItemsToRemove)
+        {
+            if (!itemValidator.TryGetItem(itemTemplateId, out var item))
+            {
+                logger.Error($"[ERROR] Unable to find item {itemTemplateId}!");
+                return;
+            }
+
+            if (item?.Properties == null)
+            {
+                logger.Error($"[ERROR] Item {itemTemplateId} has no properties!");
+                return;
+            }
+
+            compatibility.ItemConflictDecide(conflictingItemsToRemove, item.Properties.ConflictingItems);
         }
     }
 }

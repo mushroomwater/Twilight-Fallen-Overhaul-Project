@@ -4,6 +4,7 @@
     {
         public string? Caliber {  get; set; }
         public List<string> CompatibleAmmo { get; set; } = new();
+        public List<string>? ConflictingItemsToRemove { get; set; } = new();
     }
 
     public class CustomBarrelConfig : OverwriteBarrel

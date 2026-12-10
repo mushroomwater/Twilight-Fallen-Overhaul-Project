@@ -1,10 +1,16 @@
 ﻿{
   "OverwriteBarrels": {
     "67405e3b83ac5c69ae025406": {
-      "Caliber": "Caliber7.62x64"
+      "Caliber": "Caliber7.62x64",
+      "ConflictingItemsToRemove": [
+        "ClearAll"
+      ]
     },
     "67405d760098dcb5940ea1a6": {
-      "Caliber": "Caliber762x51"
+      "Caliber": "Caliber762x51",
+      "ConflictingItemsToRemove": [
+        "ClearAll"
+      ]
     }
   },
   "CustomBarrels": {
@@ -15,7 +21,15 @@
       "Description": [
         "barrel_trg_sako_m10_685mm_86x70"
       ],
-      "Caliber": "Caliber7.62x67B"
+      "Caliber": "Caliber7.62x67B",
+      "ConflictingItemsToRemove": [
+        "ClearAll"
+      ]
     }
+  },
+  "ItemConflicts": {
+    "673cb4054ff4aa8f86076f4a": [
+      "ClearAll"
+    ]
   }
 }

@@ -137,9 +137,28 @@ public class AmmoOverHaul(
                 ammo.Properties.PenetrationPower = entry.Value.PenetrationPower.Value;
             }
 
-            logger.Info(ammo.Properties.Description);
+            if (entry.Value.Velocity.HasValue)
+            {
+                ammo.Properties.InitialSpeed = entry.Value.Velocity.Value;
+            }
+
+            if (entry.Value.BulletMassGram.HasValue)
+            {
+                ammo.Properties.BulletMassGram = entry.Value.BulletMassGram.Value;
+            }
+
+            if (entry.Value.BC.HasValue)
+            {
+                ammo.Properties.BallisticCoeficient = entry.Value.BC.Value;
+            }
+
+            if (entry.Value.BulletDiameter.HasValue)
+            {
+                ammo.Properties.BulletDiameterMilimeters = entry.Value.BulletDiameter.Value;
+            }
 
             ammoCount += 1;
+            logger.Info($"vel: {ammo.Properties.Velocity}");
         }
 
         logger.Success($"[SUCCESS] {ammoCount} Ammo stats edited!");
@@ -217,7 +236,11 @@ public class AmmoOverHaul(
             {
                 Damage = entry.Value.Damage,
                 PenetrationPower = entry.Value.PenetrationPower,
-                Caliber = entry.Value.Caliber
+                Caliber = entry.Value.Caliber,
+                Velocity = entry.Value.Velocity,
+                BulletMassGram = entry.Value.BulletMassGram,
+                BallisticCoeficient = entry.Value.BC,
+                BulletDiameterMilimeters = entry.Value.BulletDiameter
             };
 
             var sourceHandbook = templateTable.Handbook.Items.FirstOrDefault(p => p.Id == sourceAmmoId);

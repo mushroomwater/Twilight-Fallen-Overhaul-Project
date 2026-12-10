@@ -5,7 +5,7 @@
       "Name": null,
       "ShortName": null,
       "Description": [
-        "A 4.6x30mm NATO FMJ SX cartridge with a 2.6 gram lead-antimony alloy core bullet with a brass full metal jacket (FMJ) in a brass case. This cartridge was developed for general military use, but the ballistic capabilities of its bullet allow it to pierce basic and intermediate ballistic body protections, however, due to its design, it has a high bounce probability off various surfaces.",
+        "A 4.6x30mm NATO FMJ SX cartridge with a 2.59 gram lead-antimony alloy core bullet with a brass full metal jacket (FMJ) in a brass case. This cartridge was developed for general military use, but the ballistic capabilities of its bullet allow it to pierce basic and intermediate ballistic body protections, however, due to its design, it has a high bounce probability off various surfaces.",
         "",
         "Caliber:\t\t\t\t4.6x30mm NATO",
         "Designer:\t\t\t\tRUAG",
@@ -16,7 +16,10 @@
         "Ballistic Coefficient:\t\t0.179"
       ],
       "Damage": null,
-      "PenetrationPower": null
+      "PenetrationPower": null,
+      "Velocity": 609,
+      "BulletMassGram": 2.59,
+      "BC": 0.179
     },
     // 5.56x45mmNATO
     "54527a984bdc2d4e668b4567": {
@@ -34,7 +37,9 @@
         "Ballistic Coefficient:\t\t0.304"
       ],
       "Damage": null,
-      "PenetrationPower": null
+      "PenetrationPower": null,
+      "Velocity": 948,
+      "BC": 0.304
     },
     "54527ac44bdc2d36668b4567": {
       "Name": null,
@@ -51,13 +56,15 @@
         "Ballistic Coefficient:\t\t0.291"
       ],
       "Damage": null,
-      "PenetrationPower": null
+      "PenetrationPower": null,
+      "Velocity": 960,
+      "BC": 0.291
     },
     "59e68f6f86f7746c9f75e846": {
       "Name": null,
       "ShortName": null,
       "Description": [
-        "A 5.56x45mm NATO M856 cartridge with a 4.1 gram lead core tracer bullet with a copper jacket, in a brass case; intended for target designation and fire adjustment in battle (Trace color: Red). This cartridge was designed in the 1980s to provide tracing capabilities to the 5.56x45mm NATO caliber weaponry used by the United States Army when used in conjunction with the M855 cartridge. Despite not having a steel penetrator tip, compared to the M855, the bullet in this cartridge is capable of piercing basic ballistic body protections, it has a high probability of rebound on various surfaces.",
+        "A 5.56x45mm NATO M856 cartridge with a 4.12 gram lead core tracer bullet with a copper jacket, in a brass case; intended for target designation and fire adjustment in battle (Trace color: Red). This cartridge was designed in the 1980s to provide tracing capabilities to the 5.56x45mm NATO caliber weaponry used by the United States Army when used in conjunction with the M855 cartridge. Despite not having a steel penetrator tip, compared to the M855, the bullet in this cartridge is capable of piercing basic ballistic body protections, it has a high probability of rebound on various surfaces.",
         "",
         "Caliber:\t\t\t\t5.56x45NATO",
         "Designer:\t\t\t\tFN Herstal",
@@ -69,7 +76,10 @@
         "Ballistic Coefficient:\t\t0.3"
       ],
       "Damage": null,
-      "PenetrationPower": null
+      "PenetrationPower": null,
+      "Velocity": 911,
+      "BulletMassGram": 4.12,
+      "BC": 0.3
     },
     "59e6906286f7746c9f75e847": {
       "Name": null,
@@ -87,13 +97,15 @@
         "Ballistic Coefficient:\t\t0.330"
       ],
       "Damage": null,
-      "PenetrationPower": null
+      "PenetrationPower": null,
+      "Velocity": 945,
+      "BC": 0.330
     },
     "59e690b686f7746c9f75e848": {
       "Name": null,
       "ShortName": null,
       "Description": [
-        "A 5.56x45mm NATO M995 cartridge with a 3.4 gram armor-piercing bullet with a tungsten carbide penetrator over an aluminum base with a copper jacket, in a brass case. This cartridge was designed during the 1990s to provide United States Army personnel with capabilities to pierce light covers and light vehicles, as well as basic and intermediate ballistic body protections, in addition to providing outstanding results against some specialized protection models. However, due to its design, it has a significant bounce probability on various surfaces.",
+        "A 5.56x45mm NATO M995 cartridge with a 3.36 gram armor-piercing bullet with a tungsten carbide penetrator over an aluminum base with a copper jacket, in a brass case. This cartridge was designed during the 1990s to provide United States Army personnel with capabilities to pierce light covers and light vehicles, as well as basic and intermediate ballistic body protections, in addition to providing outstanding results against some specialized protection models. However, due to its design, it has a significant bounce probability on various surfaces.",
         "",
         "Caliber:\t\t\t\t5.56x45NATO",
         "Designer:\t\t\t\tFFV",
@@ -104,7 +116,10 @@
         "Ballistic Coefficient:\t\t0.260"
       ],
       "Damage": null,
-      "PenetrationPower": null
+      "PenetrationPower": null,
+      "Velocity": 1030,
+      "BulletMassGram": 3.36,
+      "BC": 0.260
     },
     "59e6918f86f7746c9f75e849": {
       "Name": null,
@@ -121,7 +136,9 @@
         "Ballistic Coefficient:\t\t0.305"
       ],
       "Damage": null,
-      "PenetrationPower": null
+      "PenetrationPower": null,
+      "Velocity": 936,
+      "BC": 0.305
     },
     "59e6920f86f77411d82aa167": {
       "Name": "UMC Centerfire Rifle, .223 Rem 55 Grain",
@@ -139,7 +156,10 @@
         "Ballistic Coefficient:\t\t0.202"
       ],
       "Damage": null,
-      "PenetrationPower": null
+      "PenetrationPower": null,
+      "Velocity": 988,
+      "BulletMassGram": 3.56,
+      "BC": 0.202
     },
     "59e6927d86f77411da468256": {
       "Name": "UMC Centerfire Rifle, .223 Rem 50 Grain",
@@ -157,7 +177,10 @@
         "Ballistic Coefficient:\t\t0.192"
       ],
       "Damage": null,
-      "PenetrationPower": null
+      "PenetrationPower": null,
+      "Velocity": 1044,
+      "BulletMassGram": 3.24,
+      "BC": 0.192
     },
     "5c0d5ae286f7741e46554302": {
       "Name": "Nosler Varmagenddon FB Tipped .223 Rem 55gr",
@@ -174,7 +197,10 @@
         "Ballistic Coefficient:\t\t0.255"
       ],
       "Damage": null,
-      "PenetrationPower": null
+      "PenetrationPower": null,
+      "Velocity": 945,
+      "BulletMassGram": 3.56,
+      "BC": 0.255
     },
     "60194943740c5d77f6705eea": {
       "Name": null,
@@ -191,7 +217,9 @@
         "Ballistic Coefficient:\t\t0.306"
       ],
       "Damage": null,
-      "PenetrationPower": null
+      "PenetrationPower": null,
+      "Velocity": 907,
+      "BC": 0.306
     },
     // Needs barrel wear penalties, MOA should be 2-3, low damage
     "601949593ae8f707c4608daa": {
@@ -209,7 +237,11 @@
         "Ballistic Coefficient:\t\t0.254"
       ],
       "Damage": null,
-      "PenetrationPower": null
+      "PenetrationPower": null,
+      "Velocity": 1122,
+      "BulletMassGram": 2.79,
+      "BC": 0.179,
+      "BulletDiameter": 3.95
     }
   },
   "CustomAmmo": {
@@ -232,7 +264,11 @@
       "Damage": 75,
       "PenetrationPower": 40,
       "Caliber": "Caliber7.62x67B",
-      "InheritCompatibility": false
+      "InheritCompatibility": false,
+      "Velocity": 1003,
+      "BulletMassGram": 9.72,
+      "BC": 0.294,
+      "BulletDiameter": 7.62
     },
     "a000000000000300ab01b002": {
       "CloneFrom": "5fc382c1016cce60e8341b20",
@@ -253,7 +289,9 @@
       "Damage": 75,
       "PenetrationPower": 40,
       "Caliber": "Caliber7.62x67B",
-      "InheritCompatibility": false
+      "InheritCompatibility": false,
+      "Velocity": 902,
+      "BulletMassGram": 11.66
     },
     "a000000000000300ab01b003": {
       "CloneFrom": "5fc382c1016cce60e8341b20",
@@ -274,7 +312,9 @@
       "Damage": 75,
       "PenetrationPower": 40,
       "Caliber": "Caliber7.62x67B",
-      "InheritCompatibility": false
+      "InheritCompatibility": false,
+      "Velocity": 994,
+      "BulletMassGram": 9.72
     },
     "a000000000000300ab01b004": {
       "CloneFrom": "5fc382c1016cce60e8341b20",
@@ -295,7 +335,9 @@
       "Damage": 75,
       "PenetrationPower": 40,
       "Caliber": "Caliber7.62x67B",
-      "InheritCompatibility": false
+      "InheritCompatibility": false,
+      "Velocity": 899,
+      "BulletMassGram": 11.66
     },
     "a000000000000300ab01b005": {
       "CloneFrom": "5fc382c1016cce60e8341b20",
@@ -316,7 +358,9 @@
       "Damage": 75,
       "PenetrationPower": 40,
       "Caliber": "Caliber7.62x67B",
-      "InheritCompatibility": false
+      "InheritCompatibility": false,
+      "Velocity": 994,
+      "BulletMassGram": 9.72
     },
     "a000000000000300ab01b006": {
       "CloneFrom": "5fc382c1016cce60e8341b20",
@@ -337,7 +381,9 @@
       "Damage": 75,
       "PenetrationPower": 40,
       "Caliber": "Caliber7.62x67B",
-      "InheritCompatibility": false
+      "InheritCompatibility": false,
+      "Velocity":889,
+      "BulletMassGram": 11.66
     },
     "a000000000000300ab01b007": {
       "CloneFrom": "5fc382c1016cce60e8341b20",
@@ -358,7 +404,9 @@
       "Damage": 75,
       "PenetrationPower": 40,
       "Caliber": "Caliber7.62x67B",
-      "InheritCompatibility": false
+      "InheritCompatibility": false,
+      "Velocity": 899,
+      "BulletMassGram": 11.66
     },
     "a000000000000300ab02b001": {
       "CloneFrom": "5fc382c1016cce60e8341b20",
@@ -379,7 +427,9 @@
       "Damage": 75,
       "PenetrationPower": 40,
       "Caliber": "Caliber7.62x67B",
-      "InheritCompatibility": false
+      "InheritCompatibility": false,
+      "Velocity": 846,
+      "BulletMassGram": 14.26
     },
     "a000000000000300ab02b002": {
       "CloneFrom": "5fc382c1016cce60e8341b20",
@@ -400,7 +450,9 @@
       "Damage": 75,
       "PenetrationPower": 40,
       "Caliber": "Caliber7.62x67B",
-      "InheritCompatibility": false
+      "InheritCompatibility": false,
+      "Velocity": 902,
+      "BulletMassGram": 11.66
     },
     "a000000000000300ab02b003": {
       "CloneFrom": "5fc382c1016cce60e8341b20",
@@ -421,7 +473,9 @@
       "Damage": 75,
       "PenetrationPower": 40,
       "Caliber": "Caliber7.62x67B",
-      "InheritCompatibility": false
+      "InheritCompatibility": false,
+      "Velocity": 951,
+      "BulletMassGram": 10.69
     },
     "a000000000000300ab02b004": {
       "CloneFrom": "5fc382c1016cce60e8341b20",
@@ -442,7 +496,9 @@
       "Damage": 75,
       "PenetrationPower": 40,
       "Caliber": "Caliber7.62x67B",
-      "InheritCompatibility": false
+      "InheritCompatibility": false,
+      "Velocity": 1001,
+      "BulletMassGram": 9.72
     },
     "a000000000000300ab02b005": {
       "CloneFrom": "5fc382c1016cce60e8341b20",
@@ -463,7 +519,9 @@
       "Damage": 75,
       "PenetrationPower": 40,
       "Caliber": "Caliber7.62x67B",
-      "InheritCompatibility": false
+      "InheritCompatibility": false,
+      "Velocity": 902,
+      "BulletMassGram": 11.66
     },
     "a000000000000300ab02b006": {
       "CloneFrom": "5fc382c1016cce60e8341b20",
@@ -484,7 +542,9 @@
       "Damage": 75,
       "PenetrationPower": 40,
       "Caliber": "Caliber7.62x67B",
-      "InheritCompatibility": false
+      "InheritCompatibility": false,
+      "Velocity": 878,
+      "BulletMassGram": 12.32
     },
     "a000000000000300ab02b007": {
       "CloneFrom": "5fc382c1016cce60e8341b20",
@@ -505,7 +565,9 @@
       "Damage": 75,
       "PenetrationPower": 40,
       "Caliber": "Caliber7.62x67B",
-      "InheritCompatibility": false
+      "InheritCompatibility": false,
+      "Velocity": 887,
+      "BulletMassGram": 8.42
     },
     "a000000000000300ab03b001": {
       "CloneFrom": "5fc382c1016cce60e8341b20",
@@ -526,7 +588,9 @@
       "Damage": 75,
       "PenetrationPower": 40,
       "Caliber": "Caliber7.62x67B",
-      "InheritCompatibility": false
+      "InheritCompatibility": false,
+      "Velocity": 945,
+      "BulletMassGram": 11.66
     },
     "a000000000000300ab04b001": {
       "CloneFrom": "5fc382c1016cce60e8341b20",
@@ -547,7 +611,9 @@
       "Damage": 75,
       "PenetrationPower": 40,
       "Caliber": "Caliber7.62x67B",
-      "InheritCompatibility": false
+      "InheritCompatibility": false,
+      "Velocity": 924,
+      "BulletMassGram": 11.34
     },
     "a000000000000300ab04b002": {
       "CloneFrom": "5fc382c1016cce60e8341b20",
@@ -568,7 +634,9 @@
       "Damage": 75,
       "PenetrationPower": 40,
       "Caliber": "Caliber7.62x67B",
-      "InheritCompatibility": false
+      "InheritCompatibility": false,
+      "Velocity": 855,
+      "BulletMassGram": 12.96
     },
     "a000000000000300ab04b003": {
       "CloneFrom": "5fc382c1016cce60e8341b20",
@@ -589,7 +657,9 @@
       "Damage": 75,
       "PenetrationPower": 40,
       "Caliber": "Caliber7.62x67B",
-      "InheritCompatibility": false
+      "InheritCompatibility": false,
+      "Velocity": 930,
+      "BulletMassGram": 10.69
     },
     "a0000000000006548a01b001": {
       "CloneFrom": "5e023e6e34d52a55c3304f71",
@@ -610,7 +680,9 @@
       "Damage": 75,
       "PenetrationPower": 40,
       "Caliber": "Caliber6.5x48",
-      "InheritCompatibility": false
+      "InheritCompatibility": false,
+      "Velocity": 860,
+      "BulletMassGram": 10.37
     },
     "a0000000000006548a02b001": {
       "CloneFrom": "5e023e6e34d52a55c3304f71",
@@ -631,7 +703,9 @@
       "Damage": 75,
       "PenetrationPower": 40,
       "Caliber": "Caliber6.5x48",
-      "InheritCompatibility": false
+      "InheritCompatibility": false,
+      "Velocity": 838,
+      "BulletMassGram": 9.07
     },
     "a000000000000300ac01b001": {
       "CloneFrom": "5fc382c1016cce60e8341b20",
@@ -652,7 +726,9 @@
       "Damage": 75,
       "PenetrationPower": 40,
       "Caliber": "Caliber7.62x64",
-      "InheritCompatibility": false
+      "InheritCompatibility": false,
+      "Velocity": 917,
+      "BulletMassGram": 13.93
     }
   }
 }

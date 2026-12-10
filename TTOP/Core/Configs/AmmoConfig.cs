@@ -7,6 +7,10 @@
         public List<string> Description { get; set; } = new List<string>();
         public int? Damage {  get; set; }
         public int? PenetrationPower { get; set; }
+        public double? Velocity { get; set; }
+        public double? BulletMassGram { get; set; }
+        public double? BC {  get; set; }
+        public double? BulletDiameter { get; set; }
     }
 
     public class CustomAmmoConfig : AmmoConfig

@@ -158,7 +158,6 @@ public class AmmoOverHaul(
             }
 
             ammoCount += 1;
-            logger.Info($"vel: {ammo.Properties.Velocity}");
         }
 
         logger.Success($"[SUCCESS] {ammoCount} Ammo stats edited!");

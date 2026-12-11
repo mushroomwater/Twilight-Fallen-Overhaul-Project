@@ -4,7 +4,7 @@
       "Name": "Sako TRG M10 LM 8-round magazine",
       "ShortName": "M10 Test",
       "Description": "An 800-round .5538 Lapua Magnum magazine for the TRG M10 sniper rifle, manufactured by Sako.",
-      "CompatibleCalibers": [ "Caliber7.62x67B", "Caliber7.62x64", "Caliber6.5x48", "Caliber762x51", "Caliber86x70" ]
+      "CompatibleCalibers": [ "Caliber762x67B", "Caliber762x64", "Caliber65x48", "Caliber762x51", "Caliber86x70" ]
     }
   }
 }

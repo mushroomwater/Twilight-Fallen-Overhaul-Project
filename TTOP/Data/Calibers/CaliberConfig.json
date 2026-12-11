@@ -1,12 +1,12 @@
 ﻿{
   "Calibers": {
-    "Caliber7.62x67B": {
+    "Caliber762x67B": {
       "Name": "Caliber7.62x67B"
     },
-    "Caliber7.62x64": {
+    "Caliber762x64": {
       "Name": "Caliber7.62x64"
     },
-    "Caliber6.5x48": {
+    "Caliber65x48": {
       "Name": "Caliber6.5x48"
     }
   }

@@ -7,6 +7,8 @@
         public string? Description { get; set; }
         public List<string> Cartridges { get; set; } = new();
         public List<string> CompatibleCalibers { get; set; } = new();
+        public int? SpaceBudget { get; set; }
+        public Dictionary<string, int> SpaceCosts { get; set; } = new();
     }
 
     public class CustomMagazineConfig : MagazineConfig

@@ -3,15 +3,15 @@ using SPTarkov.DI.Annotations;
 using SPTarkov.Server.Core.DI;
 using SPTarkov.Server.Core.Models.Spt.Tables;
 using SPTarkov.Server.Core.Models.Enums;
+using SPTarkov.Server.Core.Models.Common;
 
 using TTOP.Core.Configs;
-using SPTarkov.Server.Core.Models.Common;
 using TTOP.Core.Configs.Databases;
 using TTOP.Core.Tools;
 
 namespace TTOP.Core.Systems.Magazines
 {
-    [Injectable(TypePriority = OnLoadOrder.Preload + 1)]
+    [Injectable(InjectionType.Singleton, TypePriority = OnLoadOrder.Preload + 1)]
     public class MagazineSystem(
         ISptLogger<MagazineSystem> logger,
         TemplateTable templateTable,
@@ -20,6 +20,7 @@ namespace TTOP.Core.Systems.Magazines
         : IOnLoad
     {
         public MagazineDatabaseConfig? MagazineConfig { get; private set; }
+        public MagazineClientConfig MagClientConfig { get; private set; } = new();
 
         public Task OnLoadAsync(CancellationToken cancellationToken)
         {
@@ -34,14 +35,15 @@ namespace TTOP.Core.Systems.Magazines
             {
                 MagazineConfig = magazines;
                 GenerateAmmoCompatibility();
-
                 EditMagazine(magazines.Magazines);
+                BuildClientConfig(magazines);
+
+                logger.Info($"[INFO] {MagClientConfig.MagazineSpaceData.Count} enties added to MagClientConfig.MagazineSpaceData");
 
                 logger.Success($"Magazines edited: {magazines.Magazines.Count}\n");
 
                 foreach (var entry in magazines.Magazines)
                 {
-
                     logger.Success($"Magazine id: {entry.Key}");
                     logger.Info($"\tMagazine Name: {entry.Value.Name}");
                     logger.Info($"\tNumber of Compatible Calibers: {entry.Value.CompatibleCalibers.Count}");
@@ -69,7 +71,7 @@ namespace TTOP.Core.Systems.Magazines
                 if ((magazine.Properties == null) || magazine.Properties.Cartridges == null)
                 {
                     logger.Error($"[ERROR] Entry: {entry.Key} Magazine Properties is null!");
-                    return;
+                    continue;
                 }
 
                 foreach (var slot in magazine.Properties.Cartridges)
@@ -77,7 +79,7 @@ namespace TTOP.Core.Systems.Magazines
                     if ((slot.Properties == null) || slot.Properties.Filters == null)
                     {
                         logger.Error($"[ERROR] Entry: {entry.Key} Slot Properties is null!");
-                        return;
+                        continue;
                     }
 
                     foreach (var filter in slot.Properties.Filters)
@@ -103,14 +105,9 @@ namespace TTOP.Core.Systems.Magazines
 
                 foreach (var item in templateTable.Items)
                 {
-                    if (item.Value.Parent != BaseClasses.AMMO)
+                    if ((item.Value == null) || (item.Value.Properties == null) || item.Value.Properties.Caliber == null || item.Value.Parent != BaseClasses.AMMO)
                     {
                         continue;
-                    }
-
-                    if ((item.Value == null) || (item.Value == null) || (item.Value.Properties == null) || item.Value.Properties.Caliber == null)
-                    {
-                        return;
                     }
 
                     if (magazine.Value.CompatibleCalibers.Contains(item.Value.Properties.Caliber))
@@ -118,6 +115,72 @@ namespace TTOP.Core.Systems.Magazines
                         magazine.Value.Cartridges.Add(item.Key.ToString());
                     }
                 }
+            }
+        }
+
+        private bool ValidateSpaceConfiguration(MagazineConfig config)
+        {
+            if (config.SpaceBudget == null)
+            {
+                return true;
+            }
+
+            if (config.SpaceBudget <= 0)
+            {
+                logger.Error("[ERROR] Space budget must be greater than zero!");
+                return false;
+            }
+
+            if ((config.SpaceCosts == null) || config.SpaceCosts.Count == 0)
+            {
+                logger.Error("[ERROR] Space costs cannot be null or empty!");
+                return false;
+            }
+
+            bool allPass = true;
+
+            foreach (var entry in config.SpaceCosts)
+            {
+                if (entry.Value < 1)
+                {
+                    logger.Error($"[ERROR] Space costs entry {entry.Key} less than 1!");
+                    allPass = false;
+                }
+            }
+
+            return allPass;
+        }
+
+        private void BuildClientConfig(MagazineDatabaseConfig? config)
+        {
+            if (config  == null)
+            {
+                logger.Error("[ERROR] Magazine Config returned null!");
+                return;
+            }
+
+            MagClientConfig.MagazineSpaceData.Clear();
+
+            foreach (var entry in config.Magazines)
+            {
+                if (!entry.Value.SpaceBudget.HasValue)
+                {
+                    continue;
+                }
+
+                if (!ValidateSpaceConfiguration(entry.Value))
+                {
+                    logger.Error($"[ERROR] Magzine id: {entry.Key} Failed ValidateSpaceConfiguration check!");
+                    continue;
+                }
+
+                var magSpaceConfig = new MagazineSpaceConfig
+                {
+                    SpaceBudget = entry.Value.SpaceBudget.Value,
+                    SpaceCosts = entry.Value.SpaceCosts
+                };
+
+                MagClientConfig.MagazineSpaceData.Add(entry.Key, magSpaceConfig);
             }
         }
     }

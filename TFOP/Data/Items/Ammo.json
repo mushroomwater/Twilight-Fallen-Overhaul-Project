@@ -1,0 +1,29 @@
+{
+  "AmmoDataBase": {
+    // Overrides
+    "54527a984bdc2d4e668b4567": {
+      "isOverride": true,
+      "Name": ".300 WinMag",
+      "ShortName": ".300",
+      "Description": [
+        "Test"
+      ],
+      "Caliber": "Caliber762x67B",
+      "Damage": 400,
+      "BaseClass": "AMMO"
+    },
+    // Custom Rounds
+    "a000000000000300ab01b001": {
+      "CloneFrom": "54527a984bdc2d4e668b4567",
+      "isOverride": false,
+      "Name": ".300 WinMag",
+      "ShortName": ".300",
+      "Description": [
+        null
+      ],
+      "Caliber": "Caliber762x67B",
+      "Damage": 400,
+      "BaseClass": "AMMO"
+    }
+  }
+}

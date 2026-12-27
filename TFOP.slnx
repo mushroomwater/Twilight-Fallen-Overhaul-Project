@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TFOP.Client/TFOP.Client.csproj" Id="92965ab5-faa1-40e9-af64-bdf5bc050fe5" />
+  <Project Path="TFOP/TFOP.csproj" />
+</Solution>

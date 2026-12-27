@@ -1,0 +1,5 @@
+{
+    // Enables INFO logger messages to diplay.
+  "EnableInfoLogging": true,
+  "CustomMenuMusic": true
+}

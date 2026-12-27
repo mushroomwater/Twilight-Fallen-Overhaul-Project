@@ -1,0 +1,45 @@
+﻿{
+  "673cab3e03c6a20581028bc1": {
+    "Conversions": {
+      // SAKO TRG M10 barrels
+      // .338LM
+      "673cb551093e0ea7fd0b874a": [
+        {
+          "Caliber": "Caliber86x70",
+          "RequiredParts": []
+        }
+      ],
+      "67405d760098dcb5940ea1a6": [
+        {
+          "Caliber": "Caliber86x70",
+          "RequiredParts": []
+        }
+      ],
+      "67405e3b83ac5c69ae025406": [
+        {
+          "Caliber": "Caliber86x70",
+          "RequiredParts": []
+        }
+      ],
+      // .308Win
+      "aaa0000000000308ab01b001": [
+        {
+          "Caliber": "Caliber762x51",
+          "RequiredParts": []
+        }
+      ],
+      "aaa0000000000308ab01b002": [
+        {
+          "Caliber": "Caliber762x51",
+          "RequiredParts": []
+        }
+      ],
+      "aaa0000000000308ab01b003": [
+        {
+          "Caliber": "Caliber762x51",
+          "RequiredParts": []
+        }
+      ]
+    }
+  }
+}

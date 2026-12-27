@@ -1,0 +1,61 @@
+﻿{
+  "BarrelDataBase": {
+    // Overrides
+    // SAKO TRG M10 barrels
+    // .338LM
+    "673cb551093e0ea7fd0b874a": {
+      "isOverride": true,
+      "Description": [
+        "Test"
+      ],
+      "BaseClass": "BARREL"
+    },
+    "67405d760098dcb5940ea1a6": {
+      "isOverride": true,
+      "Description": [
+        "Test"
+      ],
+      "BaseClass": "BARREL"
+    },
+    "67405e3b83ac5c69ae025406": {
+      "isOverride": true,
+      "Description": [
+        "Test"
+      ],
+      "BaseClass": "BARREL"
+    },
+    // Custom Barrels
+    // SAKO TRG M10 barrels
+    // .308Win
+    "aaa0000000000308ab01b001": {
+      "CloneFrom": "673cb551093e0ea7fd0b874a",
+      "isOverride": false,
+      "Name": "Sako TRG M10 .308 23.5 inch barrel",
+      "ShortName": ".308",
+      "Description": [
+        "Test"
+      ],
+      "BaseClass": "BARREL"
+    },
+    "aaa0000000000308ab01b002": {
+      "CloneFrom": "67405d760098dcb5940ea1a6",
+      "isOverride": false,
+      "Name": "Sako TRG M10 .308 20 inch barrel",
+      "ShortName": ".308",
+      "Description": [
+        "Test"
+      ],
+      "BaseClass": "BARREL"
+    },
+    "aaa0000000000308ab01b003": {
+      "CloneFrom": "67405e3b83ac5c69ae025406",
+      "isOverride": false,
+      "Name": "Sako TRG M10 .308 27 inch barrel",
+      "ShortName": ".308",
+      "Description": [
+        "Test"
+      ],
+      "BaseClass": "BARREL"
+    }
+  }
+}

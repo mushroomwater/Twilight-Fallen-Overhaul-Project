@@ -361,3 +361,13 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Build output
+**/bin/
+**/obj/
+.vs/
+
+# Large TFOP runtime assets
+TFOP.Client/Data/Background/*.webm
+TFOP.Client/Data/Music/*.wav
+TFOP.Client/Data/Tools/ffmpeg.exe
